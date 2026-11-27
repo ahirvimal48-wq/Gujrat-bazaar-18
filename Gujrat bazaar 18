@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Gujarat Bazaar (Digital Marketing)</title>
+  <style>
+    :root {
+      --navy: #13293D;
+      --navy-dark: #0B1926;
+      --terracotta: #C84B31;
+      --saffron: #E08E00;
+      --cream: #FDF8F0;
+      --surface: #FFFFFF;
+      --text: #1C2833;
+      --muted: #566573;
+      --border: #E5DAC9;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--cream);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, var(--navy-dark), var(--navy));
+      color: #FFFFFF;
+      padding: 40px 20px;
+      text-align: center;
+      border-bottom: 4px solid var(--saffron);
+    }
+    header .badge {
+      display: inline-block;
+      background-color: var(--saffron);
+      color: var(--navy-dark);
+      font-weight: 800;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    header h1 {
+      margin: 6px 0;
+      font-size: 2rem;
+    }
+    header p {
+      margin: 4px auto 0;
+      max-width: 680px;
+      color: #FFE0A3;
+      font-size: 0.98rem;
+    }
+    main {
+      max-width: 880px;
+      margin: 28px auto 60px;
+      padding: 0 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 14px rgba(19, 41, 61, 0.05);
+    }
+    h2 {
+      color: var(--navy);
+      margin-top: 0;
+      font-size: 1.3rem;
+      border-bottom: 2px solid var(--cream);
+      padding-bottom: 8px;
+    }
+    h3 {
+      color: var(--terracotta);
+      font-size: 1.05rem;
+      margin-top: 18px;
+      margin-bottom: 6px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.94rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: var(--navy);
+      color: #FFFFFF;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .meta-box {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+    }
+    .meta-box strong {
+      display: block;
+      color: var(--navy);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 24px 16px 40px;
+    }
+    a {
+      color: var(--terracotta);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">Google Play Compliant Privacy Policy</div>
+    <h1>Gujarat Bazaar — Digital Marketing</h1>
+    <p>બધા જ પ્રકારના વાહનો, જમીનો, પશુઓ વગેરે જાહેરાત માટે એકમાત્ર • Official Privacy Policy &amp; Data Safety Disclosure</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. Introduction &amp; Application Overview</h2>
+      <p>
+        Welcome to <strong>Gujarat Bazaar</strong> ("we", "our", or "the App"). Gujarat Bazaar is a digital marketing and classifieds marketplace application for buying, selling, and promoting tractors, cars, two-wheelers, mini loading vehicles, heavy loading vehicles, agricultural land &amp; property, animals &amp; livestock, farm implements, and related rural/commercial equipment across Gujarat.
+      </p>
+      <p>
+        This Privacy Policy explains how Gujarat Bazaar handles, accesses, stores, and protects user data in compliance with the <strong>Google Play Developer Program Policies (User Data &amp; Data Safety Policy)</strong> and applicable data protection regulations.
+      </p>
+      <div class="meta-grid">
+        <div class="meta-box">
+          <strong>Application Name</strong>
+          Gujarat Bazaar
+        </div>
+        <div class="meta-box">
+          <strong>Android Package ID</strong>
+          com.aistudio.gujaratbazaar.gbzrkm
+        </div>
+        <div class="meta-box">
+          <strong>Effective &amp; Last Updated</strong>
+          November 27, 2026
+        </div>
+        <div class="meta-box">
+          <strong>Developer Contact</strong>
+          <a href="mailto:ahirvimal48@gmail.com">ahirvimal48@gmail.com</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Information You Provide &amp; How It Is Used</h2>
+      <p>
+        Gujarat Bazaar is designed with a <strong>privacy-first, on-device storage architecture</strong>. We only process information that you voluntarily enter when creating an advertisement, generating a digital marketing flyer, or logging a buyer inquiry:
+      </p>
+      <ul>
+        <li><strong>Listing &amp; Seller Contact Details:</strong> When you post an advertisement, you may provide your seller name, 10-digit mobile number, Gujarat district, taluka/village landmark, item category, price, and item specifications (such as tractor HP, vehicle model year, land area in Vigha, or livestock details). This information is used solely to display your classified listing and generate your shareable Gujarat Bazaar Digital Marketing flyer.</li>
+        <li><strong>Buyer Inquiry &amp; Offer Records:</strong> When you record an offer or callback request on a listing, the entered buyer name, mobile number, offer amount, and message are saved locally inside the app's Saved &amp; Leads section so you can track your negotiations.</li>
+        <li><strong>User-Selected Item Photos (Zero-Permission Android Photo Picker):</strong> When you attach an image to an advertisement, the App uses the standard <strong>Android System Photo Picker</strong> (<code>ActivityResultContracts.PickVisualMedia</code>). The App only receives read access to the single photo you explicitly select and never accesses the rest of your photo library.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Google Play Data Safety Summary</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>How It Is Handled</th>
+            <th>Purpose</th>
+            <th>Shared with Third Parties?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Name &amp; Phone Number</strong><br/>(Seller / Buyer input)</td>
+            <td>Entered voluntarily by user; stored locally on device in Room SQLite database.</td>
+            <td>App functionality, displaying seller contact on ads, and initiating user-triggered phone calls or WhatsApp inquiries.</td>
+            <td>No automatic background sharing. Shared only when the user explicitly taps "Share Flyer" or "WhatsApp".</td>
+          </tr>
+          <tr>
+            <td><strong>District / Village Text</strong><br/>(Manual selection)</td>
+            <td>User selects a Gujarat district or types a village/taluka name. No GPS location sensor is tracked.</td>
+            <td>Filtering classified ads by district across Gujarat.</td>
+            <td>No.</td>
+          </tr>
+          <tr>
+            <td><strong>Photos / Media</strong><br/>(Android Photo Picker)</td>
+            <td>Selected via zero-permission Android Photo Picker URI.</td>
+            <td>Displaying the item photo on the user's classified listing card.</td>
+            <td>No.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>4. Permissions &amp; Device Access</h2>
+      <p>
+        In strict compliance with Google Play's permissions minimization policy, Gujarat Bazaar does <strong>not</strong> request restricted or high-risk permissions:
+      </p>
+      <ul>
+        <li><strong>No Broad Storage Permissions:</strong> We do <em>not</em> request <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>READ_MEDIA_IMAGES</code>, or <code>READ_MEDIA_VIDEO</code>. Media selection is handled exclusively through the zero-permission Android System Photo Picker.</li>
+        <li><strong>No Background Location Tracking:</strong> We do <em>not</em> access <code>ACCESS_FINE_LOCATION</code> or <code>ACCESS_COARSE_LOCATION</code>. District filtering is based purely on manual district selection.</li>
+        <li><strong>No Direct Call or SMS Permissions:</strong> We do <em>not</em> request <code>CALL_PHONE</code> or <code>SEND_SMS</code>. When you tap "Call Seller", "WhatsApp", or "Share WhatsApp Flyer", the App opens your device's standard Phone Dialer, WhatsApp/Messaging app, or Android Share Sheet via standard system Intents so you remain in full control.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Data Storage, Retention &amp; User Deletion Controls</h2>
+      <ul>
+        <li><strong>On-Device Storage:</strong> All user-created advertisements, saved bookmarks, digital marketing boost selections, and buyer inquiry records are stored locally on your Android device using Android Jetpack Room (SQLite).</li>
+        <li><strong>In-App Deletion:</strong> You can delete any advertisement you have created at any time by opening the listing detail page and tapping the <strong>Delete Ad</strong> (trash icon) button in the top bar.</li>
+        <li><strong>Full Data Reset:</strong> You can permanently erase all locally stored listings, bookmarks, and inquiries at any time by clearing the app's storage via <em>Android Settings &rarr; Apps &rarr; Gujarat Bazaar &rarr; Storage &amp; Cache &rarr; Clear Storage</em>, or by uninstalling the application.</li>
+        <li><strong>Support &amp; Data Inquiries:</strong> If you have shared an advertisement externally or have any data deletion request, you may email us directly at <a href="mailto:ahirvimal48@gmail.com">ahirvimal48@gmail.com</a> and we will respond promptly.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. Third-Party Services &amp; External Links</h2>
+      <p>
+        When you choose to contact a seller or promote an ad externally, the App may launch external applications installed on your device (such as your Phone Dialer, WhatsApp, SMS app, or social media apps chosen via the Android Share Sheet). Your interaction with those external platforms is governed by their respective privacy policies. We do not sell, rent, or trade your personal information to any third-party data brokers or ad networks.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Children's Privacy</h2>
+      <p>
+        Gujarat Bazaar is a commercial and agricultural classifieds marketplace intended for adults, farmers, vehicle owners, and business operators. We do not knowingly collect personal information from children under the age of 13 (or the applicable age of consent in your jurisdiction). If a parent or guardian believes a child has submitted personal details, please contact us at <a href="mailto:ahirvimal48@gmail.com">ahirvimal48@gmail.com</a> so we can assist immediately.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. ગુજરાતી સારાંશ (Gujarati Privacy Summary)</h2>
+      <p>
+        <strong>ગુજરાત બજાર (Gujarat Bazaar - Digital Marketing)</strong> એપમાં આપની ગોપનીયતા અને માહિતીની સુરક્ષા અમારી સર્વોચ્ચ પ્રાથમિકતા છે:
+      </p>
+      <ul>
+        <li>આપ જ્યારે ટ્રેક્ટર, કાર, ટુ-વ્હીલર, લોડિંગ વાહન, જમીન, પશુઓ કે ખેતીના ઓજારની જાહેરાત મૂકો છો, ત્યારે આપેલ નામ, મોબાઇલ નંબર અને વિગતો ફક્ત જાહેરાત દર્શાવવા અને ડિજિટલ માર્કેટિંગ પોસ્ટર બનાવવા માટે જ વપરાય છે.</li>
+        <li>ફોટો પસંદ કરવા માટે એન્ડ્રોઇડના સુરક્ષિત <strong>Photo Picker</strong> નો ઉપયોગ થાય છે — એપ આપની ગેલેરીના અન્ય અંગત ફોટા જોતી નથી.</li>
+        <li>આપ પોતાની મૂકેલી જાહેરાત ગમે ત્યારે એપમાંથી ડિલીટ કરી શકો છો.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>9. Changes to This Privacy Policy &amp; Contact Us</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect new features or regulatory requirements. Any updates will be posted on this page with an updated "Effective &amp; Last Updated" date.
+      </p>
+      <p>
+        If you have any questions, concerns, or requests regarding this Privacy Policy or the Gujarat Bazaar app, please contact us at:
+      </p>
+      <p>
+        <strong>Developer / Publisher:</strong> Gujarat Bazaar Digital Marketing<br />
+        <strong>Email:</strong> <a href="mailto:ahirvimal48@gmail.com">ahirvimal48@gmail.com</a><br />
+        <strong>Region:</strong> Gujarat, India
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Gujarat Bazaar — Digital Marketing. All rights reserved.
+  </footer>
+</body>
+</html>
